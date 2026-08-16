@@ -75,8 +75,11 @@ export function IdePanel({ source, progress, activeEdit, isReloading = false, fi
     <section className="ide-panel" aria-label="Live code editor">
       <div className="ide-chrome">
         <div className="ide-window-controls"><span /><span /><span /></div>
-        <div className="ide-tabs"><span className="ide-tab-active">{fileName}</span><span>{experienceLabels.ideTab}</span></div>
-        <span className={`ide-status ${isReloading ? "is-reloading" : ""}`}><i /> {status}</span>
+        <div className="ide-tabs">
+          <span className="ide-tab ide-tab-active">{fileName}</span>
+          <span className="ide-tab ide-tab-secondary">{experienceLabels.ideTab}</span>
+        </div>
+        <span className={`ide-status ${isReloading ? "is-reloading" : ""}`}><i /><b className="ide-status-label">{status}</b></span>
       </div>
       <div className="ide-editor" ref={editorRef}>
         <div className="ide-gutter" aria-hidden="true" style={{ transform: `translateY(${codeScrollY}px)` }}>{lines.map((_, index) => <span key={index}>{index + 1}</span>)}</div>

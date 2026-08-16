@@ -40,15 +40,35 @@ export function Hook({ isMotionReduced }: HookProps) {
             </div>
           </div>
         </div>
-        <div className="experience-split-screen">
-          <IdePanel
-            source={hookSource}
-            progress={typingProgress}
-            fileName={experienceLabels.ideFile}
-            language="Dart"
-            status={isSourceComplete ? experienceLabels.hook.statusReady : experienceLabels.hook.statusTyping}
-          />
-          <DeviceFrame stage={deviceStage} reloadCount={0} />
+        <div
+          className="experience-instrument-stage"
+          onPointerMove={(event) => {
+            if (event.pointerType === "touch") return;
+            const bounds = event.currentTarget.getBoundingClientRect();
+            const x = ((event.clientX - bounds.left) / bounds.width - 0.5) * 2;
+            const y = ((event.clientY - bounds.top) / bounds.height - 0.5) * 2;
+            event.currentTarget.style.setProperty("--stage-tilt-y", `${x * 2.4}deg`);
+            event.currentTarget.style.setProperty("--stage-tilt-x", `${y * -1.6}deg`);
+          }}
+          onPointerLeave={(event) => {
+            event.currentTarget.style.setProperty("--stage-tilt-y", "0deg");
+            event.currentTarget.style.setProperty("--stage-tilt-x", "0deg");
+          }}
+        >
+          <div className="experience-instrument-meta" aria-hidden="true">
+            <span><b>01</b> live build</span>
+            <span>source <i>→</i> device</span>
+          </div>
+          <div className="experience-split-screen">
+            <IdePanel
+              source={hookSource}
+              progress={typingProgress}
+              fileName={experienceLabels.ideFile}
+              language="Dart"
+              status={isSourceComplete ? experienceLabels.hook.statusReady : experienceLabels.hook.statusTyping}
+            />
+            <DeviceFrame stage={deviceStage} reloadCount={0} />
+          </div>
         </div>
         <div className="experience-scroll-hint"><span>{experienceLabels.scrollHint}</span><i>↓</i></div>
       </div>

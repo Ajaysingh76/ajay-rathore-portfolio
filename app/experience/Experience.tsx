@@ -66,6 +66,7 @@ export function Experience() {
           <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
         </nav>
+        <a className="experience-mobile-work" href="#work">Work <span aria-hidden="true">↓</span></a>
         <span className="experience-header-status"><i /> {experienceLabels.statusLabel}</span>
         <a className="experience-header-contact" href={`mailto:${profile.email}`}>Let&apos;s talk <span aria-hidden="true">↗</span></a>
       </header>
