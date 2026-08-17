@@ -1,0 +1,709 @@
+- main [ref=f3e2]:
+  - link "Skip to work" [ref=f3e3] [cursor=pointer]:
+    - /url: "#work"
+    - text: Skip to work
+    - generic [ref=f3e4]: ↓
+  - generic [ref=f3e5]:
+    - link "AR. — Ajay Singh Rathore home" [ref=f3e6] [cursor=pointer]:
+      - /url: "#hook"
+      - text: AR.
+    - navigation "Primary" [ref=f3e7]:
+      - link "Work" [ref=f3e8] [cursor=pointer]:
+        - /url: "#work"
+      - link "Experience" [ref=f3e9] [cursor=pointer]:
+        - /url: "#experience"
+      - link "Contact" [ref=f3e10] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=f3e11]: Available for work
+    - link "Let's talk" [ref=f3e13] [cursor=pointer]:
+      - /url: mailto:ajaysinghtogawas@outlook.com
+      - text: Let's talk ↗
+  - region [ref=f3e14]:
+    - generic [ref=f3e15]:
+      - generic [ref=f3e16]:
+        - paragraph [ref=f3e17]:
+          - generic [ref=f3e18]: "01"
+          - text: Frontend field notes · mobile apps · cloud foundations · web portals
+        - heading [level=1] [ref=f3e19]:
+          - text: I make product
+          - emphasis [ref=f3e20]: decisions
+          - text: visible.
+        - paragraph [ref=f3e21]: I build frontend product surfaces across mobile apps, cloud-backed systems, and web portals — with enough backend fluency to make the whole flow dependable.
+        - generic [ref=f3e22]:
+          - link "Talk about a product" [ref=f3e23] [cursor=pointer]:
+            - /url: mailto:ajaysinghtogawas@outlook.com
+            - text: Talk about a product
+            - generic [ref=f3e24]: ↗
+          - link "Begin with Nutraize" [ref=f3e25] [cursor=pointer]:
+            - /url: "#work"
+            - text: Begin with Nutraize
+            - generic [ref=f3e26]: ↓
+        - generic [ref=f3e27]:
+          - generic [ref=f3e28]: Live product
+          - strong [ref=f3e29]: Nutraize · Android · 15-second scan-to-macro loop
+      - figure "real screens / rough notes the work starts before the code" [ref=f3e30]:
+        - generic [ref=f3e31]:
+          - generic [ref=f3e32]: Study / Nutraize
+          - generic [ref=f3e33]: capture → detect → log
+        - generic "Nutraize product sequence" [ref=f3e34]:
+          - figure "capture" [ref=f3e35]:
+            - generic [ref=f3e36]: "01"
+            - img "Nutraize capture screen showing a meal ready to scan" [ref=f3e37]
+          - figure "detect" [ref=f3e39]:
+            - generic [ref=f3e40]: "02"
+            - img "Nutraize detection screen showing a meal's macros" [ref=f3e41]
+          - figure "log" [ref=f3e43]:
+            - generic [ref=f3e44]: "03"
+            - img "Nutraize log screen showing a completed meal entry" [ref=f3e45]
+        - generic [ref=f3e49]:
+          - generic [ref=f3e50]: real screens / rough notes
+          - strong [ref=f3e51]: the work starts before the code
+    - generic [ref=f3e52]:
+      - generic [ref=f3e53]: Scroll to follow the decisions
+      - generic [ref=f3e54]: ↓
+  - region [ref=f3e55]:
+    - generic [ref=f3e56]:
+      - paragraph [ref=f3e57]:
+        - generic [ref=f3e58]: "00"
+        - text: selected work / 04 studies
+      - heading "Selected work." [level=2] [ref=f3e59]
+      - paragraph [ref=f3e60]: Open a project to see the problem, constraints, decisions, stack, and the evidence behind the build.
+    - generic [ref=f3e61]:
+      - complementary "Nutraize study metadata" [ref=f3e62]:
+        - generic [ref=f3e63]: "01"
+        - generic [ref=f3e64]: Live product
+      - generic [ref=f3e66]:
+        - generic [ref=f3e67]:
+          - generic [ref=f3e68]:
+            - paragraph [ref=f3e69]:
+              - generic [ref=f3e70]: "01"
+              - text: Flutter · Supabase · AI
+            - heading "Nutraize" [level=3] [ref=f3e71]
+            - paragraph [ref=f3e72]: A meal log should feel like relief, not homework.
+            - paragraph [ref=f3e73]: A camera-first nutrition app that turns a plate into a useful macro log in a 15-second loop.
+          - generic [ref=f3e74]:
+            - generic [ref=f3e75]:
+              - generic [ref=f3e76]:
+                - generic [ref=f3e77]: capture / detect / log / 01
+                - generic [ref=f3e78]: follow the useful loop
+              - group "Nutraize product sequence" [ref=f3e79]:
+                - figure "Capture / scan" [ref=f3e80]:
+                  - generic [ref=f3e81]: "01"
+                  - img "Nutraize scanning a meal" [ref=f3e82]
+                - figure "Detect / macros" [ref=f3e84]:
+                  - generic [ref=f3e85]: "02"
+                  - img "Nutraize nutrition result screen" [ref=f3e86]
+                - figure "Log / reflect" [ref=f3e88]:
+                  - generic [ref=f3e89]: "03"
+                  - img "Nutraize product screen" [ref=f3e90]
+              - generic [ref=f3e92]:
+                - generic [ref=f3e93]: input → editable result → logged
+                - strong [ref=f3e94]: 15 sec loop
+              - img "Hand-drawn plate diagram annotating the capture to detection decision"
+            - paragraph [ref=f3e96]: Focus the sequence and use ← → to move through the screens.
+        - list "Nutraize decisions" [ref=f3e97]:
+          - listitem [ref=f3e98]:
+            - generic [ref=f3e99]: "01"
+            - strong [ref=f3e100]: a plate is the input
+          - listitem [ref=f3e101]:
+            - generic [ref=f3e102]: "02"
+            - strong [ref=f3e103]: recognition stays editable
+          - listitem [ref=f3e104]:
+            - generic [ref=f3e105]: "03"
+            - strong [ref=f3e106]: one tap finishes the loop
+        - generic [ref=f3e107]:
+          - generic [ref=f3e108]:
+            - generic [ref=f3e109]: Outcome
+            - paragraph [ref=f3e110]: 15 sec scan-to-macro
+          - generic [ref=f3e111]:
+            - generic [ref=f3e112]: My role
+            - paragraph [ref=f3e113]: Mobile product design, Flutter implementation, Supabase integration, and the AI-assisted capture-to-log workflow.
+          - link "Open product" [ref=f3e114] [cursor=pointer]:
+            - /url: https://nutraize.org
+            - text: Open product ↗
+        - group [ref=f3e115]:
+          - generic "Under the hood" [ref=f3e116] [cursor=pointer]:
+            - text: Under the hood
+            - generic [ref=f3e117]: ↘
+  - generic [ref=f3e118]:
+    - paragraph [ref=f3e119]:
+      - generic [ref=f3e120]: next study
+      - strong [ref=f3e121]: 02 — 7 Min Workout
+      - generic [ref=f3e122]: ↓
+    - generic [ref=f3e124]:
+      - generic [ref=f3e125]:
+        - text: Nutraize
+        - generic [ref=f3e126]: ✳
+      - generic [ref=f3e127]:
+        - text: Flutter
+        - generic [ref=f3e128]: ✳
+      - generic [ref=f3e129]:
+        - text: Supabase
+        - generic [ref=f3e130]: ✳
+      - generic [ref=f3e131]:
+        - text: AI food detection
+        - generic [ref=f3e132]: ✳
+      - generic [ref=f3e133]:
+        - text: Barcode scanning
+        - generic [ref=f3e134]: ✳
+      - generic [ref=f3e135]:
+        - text: Live product
+        - generic [ref=f3e136]: ✳
+      - generic [ref=f3e137]:
+        - text: 15 sec scan-to-macro
+        - generic [ref=f3e138]: ✳
+      - generic [ref=f3e139]:
+        - text: Nutraize
+        - generic [ref=f3e140]: ✳
+      - generic [ref=f3e141]:
+        - text: Flutter
+        - generic [ref=f3e142]: ✳
+      - generic [ref=f3e143]:
+        - text: Supabase
+        - generic [ref=f3e144]: ✳
+      - generic [ref=f3e145]:
+        - text: AI food detection
+        - generic [ref=f3e146]: ✳
+      - generic [ref=f3e147]:
+        - text: Barcode scanning
+        - generic [ref=f3e148]: ✳
+      - generic [ref=f3e149]:
+        - text: Live product
+        - generic [ref=f3e150]: ✳
+      - generic [ref=f3e151]:
+        - text: 15 sec scan-to-macro
+        - generic [ref=f3e152]: ✳
+  - region [ref=f3e153]:
+    - generic [ref=f3e154]:
+      - complementary "7 Min Workout study metadata" [ref=f3e155]:
+        - generic [ref=f3e156]: "02"
+        - generic [ref=f3e157]: Android build
+        - generic [ref=f3e158]: "2025"
+      - generic [ref=f3e160]:
+        - generic [ref=f3e161]:
+          - generic [ref=f3e162]:
+            - paragraph [ref=f3e163]:
+              - generic [ref=f3e164]: "02"
+              - text: Kotlin · Android SDK · Room
+            - heading "7 Min Workout" [level=3] [ref=f3e165]
+            - paragraph [ref=f3e166]: A timer that never makes you wonder what happens next.
+            - paragraph [ref=f3e167]: A guided Android workout that turns a short timer into a complete session with cues, exercise visuals, BMI, and history.
+          - generic [ref=f3e168]:
+            - generic [ref=f3e169]:
+              - generic [ref=f3e170]:
+                - generic [ref=f3e171]: start / sustain / remember / 02
+                - generic [ref=f3e172]: hold the interval rhythm
+              - group "7 Min Workout product sequence" [ref=f3e173]:
+                - figure "Start / choose" [ref=f3e174]:
+                  - generic [ref=f3e175]: "01"
+                  - img "7 Min Workout home screen" [ref=f3e176]
+                - figure "Guide / move" [ref=f3e178]:
+                  - generic [ref=f3e179]: "02"
+                  - img "7 Min Workout timer screen" [ref=f3e180]
+                - figure "Remember / history" [ref=f3e182]:
+                  - generic [ref=f3e183]: "03"
+                  - img "7 Min Workout history screen" [ref=f3e184]
+              - generic [ref=f3e186]:
+                - generic [ref=f3e187]: cue → timer → history
+                - strong [ref=f3e188]: 12 moves
+              - img "Hand-drawn timer diagram annotating the workout interval rhythm"
+            - paragraph [ref=f3e190]: Focus the sequence and use ← → to move through the screens.
+        - list "7 Min Workout decisions" [ref=f3e191]:
+          - listitem [ref=f3e192]:
+            - generic [ref=f3e193]: "01"
+            - strong [ref=f3e194]: make the current state obvious
+          - listitem [ref=f3e195]:
+            - generic [ref=f3e196]: "02"
+            - strong [ref=f3e197]: give rest its own rhythm
+          - listitem [ref=f3e198]:
+            - generic [ref=f3e199]: "03"
+            - strong [ref=f3e200]: remember the work
+        - generic [ref=f3e201]:
+          - generic [ref=f3e202]:
+            - generic [ref=f3e203]: Outcome
+            - paragraph [ref=f3e204]: 12 guided exercises
+          - generic [ref=f3e205]:
+            - generic [ref=f3e206]: My role
+            - paragraph [ref=f3e207]: Android implementation, workout state, timer interactions, Room history, and the exercise guidance flow.
+          - link "View repository" [ref=f3e208] [cursor=pointer]:
+            - /url: https://github.com/Ajaysingh76/7-Minute-workout
+            - text: View repository ↗
+        - group [ref=f3e209]:
+          - generic "Under the hood" [ref=f3e210] [cursor=pointer]:
+            - text: Under the hood
+            - generic [ref=f3e211]: ↘
+  - generic [ref=f3e212]:
+    - paragraph [ref=f3e213]:
+      - generic [ref=f3e214]: next study
+      - strong [ref=f3e215]: 03 — Yoga
+      - generic [ref=f3e216]: ↓
+    - generic [ref=f3e218]:
+      - generic [ref=f3e219]:
+        - text: 7 Min Workout
+        - generic [ref=f3e220]: ✳
+      - generic [ref=f3e221]:
+        - text: Kotlin
+        - generic [ref=f3e222]: ✳
+      - generic [ref=f3e223]:
+        - text: Android SDK
+        - generic [ref=f3e224]: ✳
+      - generic [ref=f3e225]:
+        - text: Room
+        - generic [ref=f3e226]: ✳
+      - generic [ref=f3e227]:
+        - text: ViewBinding
+        - generic [ref=f3e228]: ✳
+      - generic [ref=f3e229]:
+        - text: Android build
+        - generic [ref=f3e230]: ✳
+      - generic [ref=f3e231]:
+        - text: 12 guided exercises
+        - generic [ref=f3e232]: ✳
+      - generic [ref=f3e233]:
+        - text: 7 Min Workout
+        - generic [ref=f3e234]: ✳
+      - generic [ref=f3e235]:
+        - text: Kotlin
+        - generic [ref=f3e236]: ✳
+      - generic [ref=f3e237]:
+        - text: Android SDK
+        - generic [ref=f3e238]: ✳
+      - generic [ref=f3e239]:
+        - text: Room
+        - generic [ref=f3e240]: ✳
+      - generic [ref=f3e241]:
+        - text: ViewBinding
+        - generic [ref=f3e242]: ✳
+      - generic [ref=f3e243]:
+        - text: Android build
+        - generic [ref=f3e244]: ✳
+      - generic [ref=f3e245]:
+        - text: 12 guided exercises
+        - generic [ref=f3e246]: ✳
+  - region [ref=f3e247]:
+    - generic [ref=f3e248]:
+      - complementary "Yoga study metadata" [ref=f3e249]:
+        - generic [ref=f3e250]: "03"
+        - generic [ref=f3e251]: Project build
+        - generic [ref=f3e252]: "2025"
+      - generic [ref=f3e254]:
+        - generic [ref=f3e255]:
+          - generic [ref=f3e256]:
+            - paragraph [ref=f3e257]:
+              - generic [ref=f3e258]: "03"
+              - text: Flutter · Video Player
+            - heading "Yoga" [level=3] [ref=f3e259]
+            - paragraph [ref=f3e260]: A practice space should get quieter as it gets useful.
+            - paragraph [ref=f3e261]: A calm Flutter practice space with animated tutorials, session timing, progress, personalized plans, and reminders.
+          - generic [ref=f3e262]:
+            - generic [ref=f3e263]:
+              - generic [ref=f3e264]:
+                - generic [ref=f3e265]: arrive / practice / return / 03
+                - generic [ref=f3e266]: let the pace soften
+              - group "Yoga product sequence" [ref=f3e267]:
+                - figure "Discover / practice" [ref=f3e268]:
+                  - generic [ref=f3e269]: "01"
+                  - img "Yoga app home visual" [ref=f3e270]
+                - figure "Choose / course" [ref=f3e272]:
+                  - generic [ref=f3e273]: "02"
+                  - img "Yoga course card" [ref=f3e274]
+                - figure "Guide / pose" [ref=f3e276]:
+                  - generic [ref=f3e277]: "03"
+                  - img "Yoga pose visual" [ref=f3e278]
+              - generic [ref=f3e280]:
+                - generic [ref=f3e281]: choose → breathe → return
+                - strong [ref=f3e282]: quiet mode
+              - img "Hand-drawn breathing diagram annotating the practice pacing"
+            - paragraph [ref=f3e284]: Focus the sequence and use ← → to move through the screens.
+        - list "Yoga decisions" [ref=f3e285]:
+          - listitem [ref=f3e286]:
+            - generic [ref=f3e287]: "01"
+            - strong [ref=f3e288]: lower the decision load
+          - listitem [ref=f3e289]:
+            - generic [ref=f3e290]: "02"
+            - strong [ref=f3e291]: let the breath lead
+          - listitem [ref=f3e292]:
+            - generic [ref=f3e293]: "03"
+            - strong [ref=f3e294]: leave a quiet trace
+        - generic [ref=f3e295]:
+          - generic [ref=f3e296]:
+            - generic [ref=f3e297]: Outcome
+            - paragraph [ref=f3e298]: Animated tutorials + session timer
+          - generic [ref=f3e299]:
+            - generic [ref=f3e300]: My role
+            - paragraph [ref=f3e301]: Cross-platform UI, media playback, navigation structure, and the course-to-session experience.
+          - link "View repository" [ref=f3e302] [cursor=pointer]:
+            - /url: https://github.com/Ajaysingh76/Yoga
+            - text: View repository ↗
+        - group [ref=f3e303]:
+          - generic "Under the hood" [ref=f3e304] [cursor=pointer]:
+            - text: Under the hood
+            - generic [ref=f3e305]: ↘
+  - generic [ref=f3e306]:
+    - paragraph [ref=f3e307]:
+      - generic [ref=f3e308]: next study
+      - strong [ref=f3e309]: 04 — Foodie Flow
+      - generic [ref=f3e310]: ↓
+    - generic [ref=f3e312]:
+      - generic [ref=f3e313]:
+        - text: Yoga
+        - generic [ref=f3e314]: ✳
+      - generic [ref=f3e315]:
+        - text: Flutter
+        - generic [ref=f3e316]: ✳
+      - generic [ref=f3e317]:
+        - text: Dart
+        - generic [ref=f3e318]: ✳
+      - generic [ref=f3e319]:
+        - text: video_player
+        - generic [ref=f3e320]: ✳
+      - generic [ref=f3e321]:
+        - text: YouTube Player
+        - generic [ref=f3e322]: ✳
+      - generic [ref=f3e323]:
+        - text: Project build
+        - generic [ref=f3e324]: ✳
+      - generic [ref=f3e325]:
+        - text: Animated tutorials + session timer
+        - generic [ref=f3e326]: ✳
+      - generic [ref=f3e327]:
+        - text: Yoga
+        - generic [ref=f3e328]: ✳
+      - generic [ref=f3e329]:
+        - text: Flutter
+        - generic [ref=f3e330]: ✳
+      - generic [ref=f3e331]:
+        - text: Dart
+        - generic [ref=f3e332]: ✳
+      - generic [ref=f3e333]:
+        - text: video_player
+        - generic [ref=f3e334]: ✳
+      - generic [ref=f3e335]:
+        - text: YouTube Player
+        - generic [ref=f3e336]: ✳
+      - generic [ref=f3e337]:
+        - text: Project build
+        - generic [ref=f3e338]: ✳
+      - generic [ref=f3e339]:
+        - text: Animated tutorials + session timer
+        - generic [ref=f3e340]: ✳
+  - region [ref=f3e341]:
+    - generic [ref=f3e342]:
+      - complementary "Foodie Flow study metadata" [ref=f3e343]:
+        - generic [ref=f3e344]: "04"
+        - generic [ref=f3e345]: Tested prototype
+        - generic [ref=f3e346]: "2025"
+      - generic [ref=f3e348]:
+        - generic [ref=f3e349]:
+          - generic [ref=f3e350]:
+            - paragraph [ref=f3e351]:
+              - generic [ref=f3e352]: "04"
+              - text: Flutter · BLoC · Clean Architecture
+            - heading "Foodie Flow" [level=3] [ref=f3e353]
+            - paragraph [ref=f3e354]: A failed checkout should not erase the order you just made.
+            - paragraph [ref=f3e355]: A scoped food-ordering workflow that makes restaurant browsing, cart state, checkout, failure, and retry feel like one path.
+          - generic [ref=f3e356]:
+            - generic [ref=f3e357]:
+              - generic [ref=f3e358]:
+                - generic [ref=f3e359]: browse / decide / recover / 04
+                - generic [ref=f3e360]: keep context through failure
+              - group "Foodie Flow product sequence" [ref=f3e361]:
+                - figure "Browse / restaurants" [ref=f3e362]:
+                  - generic [ref=f3e363]: "01"
+                  - img "Foodie Flow restaurant list screen" [ref=f3e364]
+                - figure "Choose / menu" [ref=f3e366]:
+                  - generic [ref=f3e367]: "02"
+                  - img "Foodie Flow menu screen" [ref=f3e368]
+                - figure "Review / checkout" [ref=f3e370]:
+                  - generic [ref=f3e371]: "03"
+                  - img "Foodie Flow cart and checkout screen" [ref=f3e372]
+              - generic [ref=f3e374]:
+                - generic [ref=f3e375]: cart → checkout → retry
+                - strong [ref=f3e376]: state held
+            - paragraph [ref=f3e378]: Focus the sequence and use ← → to move through the screens.
+        - list "Foodie Flow decisions" [ref=f3e379]:
+          - listitem [ref=f3e380]:
+            - generic [ref=f3e381]: "01"
+            - strong [ref=f3e382]: keep the cart in context
+          - listitem [ref=f3e383]:
+            - generic [ref=f3e384]: "02"
+            - strong [ref=f3e385]: make failure recoverable
+          - listitem [ref=f3e386]:
+            - generic [ref=f3e387]: "03"
+            - strong [ref=f3e388]: let success feel earned
+        - generic [ref=f3e389]:
+          - generic [ref=f3e390]:
+            - generic [ref=f3e391]: Outcome
+            - paragraph [ref=f3e392]: 3 tested state boundaries
+          - generic [ref=f3e393]:
+            - generic [ref=f3e394]: My role
+            - paragraph [ref=f3e395]: Flutter architecture, BLoC/Cubit state, dependency injection, checkout motion, and test coverage.
+          - link "View repository" [ref=f3e396] [cursor=pointer]:
+            - /url: https://github.com/Ajaysingh76/food-order
+            - text: View repository ↗
+        - group [ref=f3e397]:
+          - generic "Under the hood" [ref=f3e398] [cursor=pointer]:
+            - text: Under the hood
+            - generic [ref=f3e399]: ↘
+  - region [ref=f3e400]:
+    - generic [ref=f3e401]:
+      - generic [ref=f3e402]:
+        - paragraph [ref=f3e403]: Archive / 03 builds
+        - heading "More builds." [level=2] [ref=f3e404]
+      - paragraph [ref=f3e405]: Smaller experiments and prototypes — kept honest about what they are.
+    - generic [ref=f3e406]:
+      - generic [ref=f3e407]: 01—03 / range studies
+      - generic [ref=f3e408]: source links stay open
+    - generic [ref=f3e409]:
+      - article [ref=f3e410]:
+        - generic [ref=f3e411]:
+          - generic [ref=f3e412]: "01"
+          - generic [ref=f3e413]: Playable build
+          - generic [ref=f3e414]: "2025"
+        - generic [ref=f3e415]:
+          - generic "Tic Tac Toe interface preview" [ref=f3e416]:
+            - generic [ref=f3e417]: Celebrate / win
+            - generic [ref=f3e418]: 02/02
+            - generic [ref=f3e419]:
+              - generic [ref=f3e424]: PLAYER X WINS
+              - generic [ref=f3e425]:
+                - generic [ref=f3e427]: ×
+                - generic [ref=f3e428]: o
+                - generic [ref=f3e430]: ×
+                - generic [ref=f3e431]: o
+                - generic [ref=f3e432]: ×
+          - generic [ref=f3e435]:
+            - paragraph [ref=f3e436]: Flutter · Custom Paint · Motion
+            - heading "Tic Tac Toe" [level=3] [ref=f3e437]
+            - paragraph [ref=f3e438]: "A small game treated like a product: two modes, dynamic themes, undo, haptics, score memory, and a real celebration when you win."
+            - paragraph [ref=f3e439]: 2 play modes + undo
+            - generic "Tic Tac Toe stack" [ref=f3e440]:
+              - generic [ref=f3e441]: Flutter
+              - generic [ref=f3e442]: ·Dart
+              - generic [ref=f3e443]: ·CustomPainter
+              - generic [ref=f3e444]: ·Haptics
+            - link "View repository" [ref=f3e445] [cursor=pointer]:
+              - /url: https://github.com/Ajaysingh76/mini-tic-tac-toe
+              - text: View repository
+              - generic [ref=f3e446]: ↗
+      - article [ref=f3e447]:
+        - generic [ref=f3e448]:
+          - generic [ref=f3e449]: "02"
+          - generic [ref=f3e450]: UI prototype
+          - generic [ref=f3e451]: "2025"
+        - generic [ref=f3e452]:
+          - generic "Sell Gaming Gear interface preview" [ref=f3e453]:
+            - generic [ref=f3e454]: Listing form
+            - generic [ref=f3e455]: 01/02
+            - generic [ref=f3e456]:
+              - generic [ref=f3e461]: LISTING FORM
+              - emphasis [ref=f3e466]: Preview listing
+          - generic [ref=f3e467]:
+            - paragraph [ref=f3e468]: React Native · Node.js
+            - heading "Sell Gaming Gear" [level=3] [ref=f3e469]
+            - paragraph [ref=f3e470]: A mobile-first listing flow for turning gaming gear details into a reviewable listing without the form fatigue.
+            - paragraph [ref=f3e471]: 5 listing inputs, one clear next step
+            - generic "Sell Gaming Gear stack" [ref=f3e472]:
+              - generic [ref=f3e473]: React Native
+              - generic [ref=f3e474]: ·React Navigation
+              - generic [ref=f3e475]: ·Picker
+              - generic [ref=f3e476]: ·Form states
+            - link "View repository" [ref=f3e477] [cursor=pointer]:
+              - /url: https://github.com/Ajaysingh76/SellGamingGear
+              - text: View repository
+              - generic [ref=f3e478]: ↗
+      - article [ref=f3e479]:
+        - generic [ref=f3e480]:
+          - generic [ref=f3e481]: "03"
+          - generic [ref=f3e482]: Archive study
+          - generic [ref=f3e483]: Archive
+        - generic [ref=f3e484]:
+          - generic "Mini eCommerce interface preview" [ref=f3e485]:
+            - generic [ref=f3e486]: Browse / catalog
+            - generic [ref=f3e487]: 01/02
+            - generic [ref=f3e488]: SHOP / CART
+          - generic [ref=f3e498]:
+            - paragraph [ref=f3e499]: Flutter · GetX
+            - heading "Mini eCommerce" [level=3] [ref=f3e500]
+            - paragraph [ref=f3e501]: A compact storefront prototype focused on the visual rhythm from product discovery to cart.
+            - paragraph [ref=f3e502]: Catalog → cart focus
+            - generic "Mini eCommerce stack" [ref=f3e503]:
+              - generic [ref=f3e504]: Flutter
+              - generic [ref=f3e505]: ·Dart
+              - generic [ref=f3e506]: ·GetX
+              - generic [ref=f3e507]: ·Cart state
+            - link "View GitHub profile" [ref=f3e508] [cursor=pointer]:
+              - /url: https://github.com/Ajaysingh76
+              - text: View GitHub profile
+              - generic [ref=f3e509]: ↗
+  - region [ref=f3e510]:
+    - generic [ref=f3e511]:
+      - generic [ref=f3e512]:
+        - paragraph [ref=f3e513]: Frontend practice / field guide
+        - heading "Experience." [level=2] [ref=f3e514]
+      - paragraph [ref=f3e515]: "A public-safe map of the frontend surfaces I’ve worked on: mobile apps, backend and cloud foundations, and the web portal I’m building now."
+    - article [ref=f3e516]:
+      - generic [ref=f3e517]:
+        - generic [ref=f3e518]: "01"
+        - generic [ref=f3e520]: NOW
+      - generic [ref=f3e521]:
+        - generic [ref=f3e522]:
+          - generic [ref=f3e523]: Current role
+          - generic [ref=f3e524]: Present
+        - paragraph [ref=f3e525]: nineti GMBH
+        - heading "Web portal frontend" [level=3] [ref=f3e526]
+        - paragraph [ref=f3e527]: Frontend Developer · Energy data · B2B web platform
+        - paragraph [ref=f3e528]: Building the frontend for a web portal that turns energy data from properties and meters into a clear, dependable workflow for the people managing it.
+        - generic [ref=f3e529]:
+          - generic [ref=f3e530]: Product vocabulary
+          - list [ref=f3e531]:
+            - listitem [ref=f3e532]: ↳Property → meter views
+            - listitem [ref=f3e533]: ↳Dense information hierarchy
+            - listitem [ref=f3e534]: ↳Reliable UI states
+        - paragraph [ref=f3e535]: Public view / no production UI, internal URLs, or customer data.
+        - generic "nineti GMBH technologies" [ref=f3e536]:
+          - generic [ref=f3e537]: Frontend
+          - generic [ref=f3e538]: ·Web portal
+          - generic [ref=f3e539]: ·Data workflows
+      - generic [ref=f3e540]:
+        - 'generic "WEB PORTAL / PUBLIC-SAFE: Domain map, not product UI" [ref=f3e541]':
+          - generic [ref=f3e542]:
+            - generic [ref=f3e543]: WEB PORTAL / PUBLIC-SAFE
+            - generic [ref=f3e544]: NO SCREENSHOT
+          - paragraph [ref=f3e545]: Domain map, not product UI
+          - list [ref=f3e546]:
+            - listitem [ref=f3e547]:
+              - generic [ref=f3e548]: "01"
+              - strong [ref=f3e549]: Property
+            - listitem [ref=f3e550]:
+              - generic [ref=f3e551]: "02"
+              - strong [ref=f3e552]: Meter
+            - listitem [ref=f3e553]:
+              - generic [ref=f3e554]: "03"
+              - strong [ref=f3e555]: Reading state
+            - listitem [ref=f3e556]:
+              - generic [ref=f3e557]: "04"
+              - strong [ref=f3e558]: Workflow
+          - paragraph [ref=f3e559]: The unreleased portal is intentionally withheld. This board only shows the shape of the problem.
+        - generic [ref=f3e560]: Public-safe reconstruction / product surface withheld
+    - generic [ref=f3e561]:
+      - generic [ref=f3e562]: Earlier surfaces
+      - generic [ref=f3e563]: 03 surfaces / kept in context
+    - list "Earlier frontend work" [ref=f3e564]:
+      - listitem [ref=f3e565]:
+        - generic [ref=f3e566]:
+          - generic [ref=f3e567]:
+            - generic [ref=f3e568]: "2024"
+            - generic [ref=f3e569]: "02"
+          - paragraph [ref=f3e570]: Mobile Dev Intern · Console Kit · React Native · Node.js / MongoDB foundations
+          - heading "Mobile app frontend" [level=3] [ref=f3e571]
+          - paragraph [ref=f3e572]: Built a React Native gaming-gear listing experience and worked across the mobile UI and supporting Node.js/MongoDB foundations.
+          - 'generic "MOBILE LISTING: Gear → review" [ref=f3e573]':
+            - generic [ref=f3e574]:
+              - generic [ref=f3e575]: MOBILE LISTING
+              - generic [ref=f3e576]: FIELD NOTE
+            - paragraph [ref=f3e577]: Gear → review
+            - list [ref=f3e578]:
+              - listitem [ref=f3e579]:
+                - generic [ref=f3e580]: "01"
+                - strong [ref=f3e581]: Gaming gear
+              - listitem [ref=f3e582]:
+                - generic [ref=f3e583]: "02"
+                - strong [ref=f3e584]: Listing UI
+              - listitem [ref=f3e585]:
+                - generic [ref=f3e586]: "03"
+                - strong [ref=f3e587]: Node / MongoDB
+            - paragraph [ref=f3e588]: A mobile listing experience with supporting server foundations.
+          - generic "Console Kit technologies" [ref=f3e589]:
+            - generic [ref=f3e590]: Frontend
+            - generic [ref=f3e591]: ·React Native
+            - generic [ref=f3e592]: ·Node.js
+            - generic [ref=f3e593]: ·MongoDB
+      - listitem [ref=f3e594]:
+        - generic [ref=f3e595]:
+          - generic [ref=f3e596]:
+            - generic [ref=f3e597]: 2023–24
+            - generic [ref=f3e598]: "03"
+          - paragraph [ref=f3e599]: Trainee · REST APIs · cloud workflows
+          - heading "Backend + cloud foundations" [level=3] [ref=f3e600]
+          - paragraph [ref=f3e601]: Worked on scalable REST APIs and the cloud-backed workflows around them.
+          - 'generic "BACKEND / CLOUD: Request → reliable surface" [ref=f3e602]':
+            - generic [ref=f3e603]:
+              - generic [ref=f3e604]: BACKEND / CLOUD
+              - generic [ref=f3e605]: FIELD NOTE
+            - paragraph [ref=f3e606]: Request → reliable surface
+            - list [ref=f3e607]:
+              - listitem [ref=f3e608]:
+                - generic [ref=f3e609]: "01"
+                - strong [ref=f3e610]: REST API
+              - listitem [ref=f3e611]:
+                - generic [ref=f3e612]: "02"
+                - strong [ref=f3e613]: Cloud workflow
+              - listitem [ref=f3e614]:
+                - generic [ref=f3e615]: "03"
+                - strong [ref=f3e616]: Reliable data
+            - paragraph [ref=f3e617]: A systems chapter kept at the level of the work, not internal detail.
+          - generic "Systems chapter technologies" [ref=f3e618]:
+            - generic [ref=f3e619]: Backend
+            - generic [ref=f3e620]: ·Cloud
+            - generic [ref=f3e621]: ·REST APIs
+      - listitem [ref=f3e622]:
+        - generic [ref=f3e623]:
+          - generic [ref=f3e624]:
+            - generic [ref=f3e625]: "2024"
+            - generic [ref=f3e626]: "04"
+          - paragraph [ref=f3e627]: Flutter Intern · CodSoft · Flutter / Dart
+          - heading "Cross-platform app builds" [level=3] [ref=f3e628]
+          - paragraph [ref=f3e629]: Shipped three cross-platform apps, including a music player and a to-do list.
+          - 'generic "CROSS-PLATFORM SET: 03 app builds" [ref=f3e630]':
+            - generic [ref=f3e631]:
+              - generic [ref=f3e632]: CROSS-PLATFORM SET
+              - generic [ref=f3e633]: FIELD NOTE
+            - paragraph [ref=f3e634]: 03 app builds
+            - list [ref=f3e635]:
+              - listitem [ref=f3e636]:
+                - generic [ref=f3e637]: "01"
+                - strong [ref=f3e638]: Music player
+              - listitem [ref=f3e639]:
+                - generic [ref=f3e640]: "02"
+                - strong [ref=f3e641]: To-do list
+              - listitem [ref=f3e642]:
+                - generic [ref=f3e643]: "03"
+                - strong [ref=f3e644]: Flutter / Dart
+            - paragraph [ref=f3e645]: Two named builds plus the broader internship chapter.
+          - generic "CodSoft technologies" [ref=f3e646]:
+            - generic [ref=f3e647]: Frontend
+            - generic [ref=f3e648]: ·Flutter
+            - generic [ref=f3e649]: ·Dart
+  - region [ref=f3e650]:
+    - generic [ref=f3e651]:
+      - generic [ref=f3e652]: Open invitation / 04
+      - paragraph [ref=f3e653]: Available for frontend product work.
+      - generic [ref=f3e654]: ↗
+    - heading [level=2] [ref=f3e655]:
+      - text: Let's build
+      - emphasis [ref=f3e656]: something people use.
+    - link "Email Ajay at ajaysinghtogawas@outlook.com" [ref=f3e657] [cursor=pointer]:
+      - /url: mailto:ajaysinghtogawas@outlook.com
+      - generic [ref=f3e658]: Email Ajay
+      - generic [ref=f3e659]: ajaysinghtogawas@outlook.com
+      - generic [ref=f3e660]: ↗
+    - generic [ref=f3e661]:
+      - link "LinkedIn" [ref=f3e662] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/sg-rathore-ajay
+        - text: LinkedIn ↗
+      - link "GitHub" [ref=f3e663] [cursor=pointer]:
+        - /url: https://github.com/Ajaysingh76
+        - text: GitHub ↗
+  - generic [ref=f3e664]:
+    - generic [ref=f3e665]: © 2026 Ajay Singh Rathore
+    - generic [ref=f3e666]: Frontend developer · React · Flutter · Node.js
+    - generic [ref=f3e667]:
+      - link "View static portfolio" [ref=f3e668] [cursor=pointer]:
+        - /url: /?static=1
+      - link "LinkedIn" [ref=f3e669] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/sg-rathore-ajay
+        - text: LinkedIn ↗
+      - link "GitHub" [ref=f3e670] [cursor=pointer]:
+        - /url: https://github.com/Ajaysingh76
+        - text: GitHub ↗

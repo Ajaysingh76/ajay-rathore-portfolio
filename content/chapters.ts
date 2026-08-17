@@ -1,19 +1,41 @@
 export type ProjectAccent = "coral" | "mint" | "lavender";
 
+export type ChapterStudyLayout = "scan" | "tempo" | "breath" | "recovery";
+
+/** One scroll-driven hot-reload edit applied on top of a chapter's source. */
+export type ChapterCodeEdit = {
+  id: string;
+  before: string;
+  after: string;
+  reloadTime: number;
+  narration: string;
+};
+
 /**
- * Code data that drives the chapter engine's IDE panel and scroll-driven edits.
- * Each featured chapter provides its own source and edits so ChapterScene is
- * entirely data-driven.
+ * Simplified Dart shown "under the hood" of each featured study — the real
+ * heart of the app, kept honest and reviewable.
  */
 export type ChapterCode = {
-  /** Simplified source — types into the IDE panel during beat 2. */
   source: string;
-  /** Scroll-driven edits applied on top of source (same shape as HotReloadEdit). */
-  edits: readonly HotReloadEdit[];
-  /** Progress threshold where edits begin typing (default 0.18). */
-  editWindowStart?: number;
-  /** Terminal-style build stamp shown during beat 1. */
+  edits: readonly ChapterCodeEdit[];
+  /** Terminal-style build stamp. */
   compileStamp: string;
+};
+
+/**
+ * The editorial layer of a field study: an opinionated headline, the three
+ * decisions the study walks through, and an optional hand-drawn ink annotation.
+ */
+export type ChapterStudy = {
+  layout: ChapterStudyLayout;
+  headline: string;
+  notes: readonly string[];
+  illustration?: {
+    src: string;
+    alt: string;
+    /** Layout hint for the ink's board position (e.g. "is-plate"). */
+    className: string;
+  };
 };
 
 export type ProjectImage =
@@ -28,8 +50,6 @@ export type ProjectImage =
       alt: string;
       label: string;
     };
-
-import { type HotReloadEdit } from "./experience";
 
 export type Chapter = {
   index: string;
@@ -55,7 +75,8 @@ export type Chapter = {
   result: string;
   stack: readonly string[];
   gallery: readonly ProjectImage[];
-  /** Chapter engine data for featured chapters with scroll-driven IDE/code. */
+  /** Featured studies only: editorial + code layers for the interactive experience. */
+  study?: ChapterStudy;
   code?: ChapterCode;
 };
 
@@ -76,6 +97,16 @@ export const chapters = [
     sourceLabel: "Open product",
     accent: "coral",
     metric: "15 sec scan-to-macro",
+    study: {
+      layout: "scan",
+      headline: "A meal log should feel like relief, not homework.",
+      notes: ["a plate is the input", "recognition stays editable", "one tap finishes the loop"],
+      illustration: {
+        src: "/project-media/field-notes/nutraize-plate.png",
+        alt: "Hand-drawn plate diagram annotating the capture to detection decision",
+        className: "is-plate",
+      },
+    },
     role: "Mobile product design, Flutter implementation, Supabase integration, and the AI-assisted capture-to-log workflow.",
     challenge:
       "Manual calorie tracking asks people to search databases, type every ingredient, and guess portions. The product had to make the first useful log feel immediate.",
@@ -227,6 +258,16 @@ class _FoodScannerState extends State<FoodScanner> {
     sourceLabel: "View repository",
     accent: "lavender",
     metric: "12 guided exercises",
+    study: {
+      layout: "tempo",
+      headline: "A timer that never makes you wonder what happens next.",
+      notes: ["make the current state obvious", "give rest its own rhythm", "remember the work"],
+      illustration: {
+        src: "/project-media/field-notes/workout-timer.png",
+        alt: "Hand-drawn timer diagram annotating the workout interval rhythm",
+        className: "is-timer",
+      },
+    },
     role: "Android implementation, workout state, timer interactions, Room history, and the exercise guidance flow.",
     challenge:
       "A seven-minute workout is only useful when the app removes the need to plan, remember, or stare at a clock. Every interval transition had to be obvious.",
@@ -326,6 +367,16 @@ class WorkoutSessionViewModel(
     sourceLabel: "View repository",
     accent: "coral",
     metric: "Animated tutorials + session timer",
+    study: {
+      layout: "breath",
+      headline: "A practice space should get quieter as it gets useful.",
+      notes: ["lower the decision load", "let the breath lead", "leave a quiet trace"],
+      illustration: {
+        src: "/project-media/field-notes/yoga-breath.png",
+        alt: "Hand-drawn breathing diagram annotating the practice pacing",
+        className: "is-breath",
+      },
+    },
     role: "Cross-platform UI, media playback, navigation structure, and the course-to-session experience.",
     challenge:
       "A yoga app needs to make the next practice feel approachable, not turn a quiet ritual into a dashboard full of choices.",
@@ -440,6 +491,11 @@ class _BreathingWidgetState extends State<BreathingWidget> {
     sourceLabel: "View repository",
     accent: "mint",
     metric: "3 tested state boundaries",
+    study: {
+      layout: "recovery",
+      headline: "A failed checkout should not erase the order you just made.",
+      notes: ["keep the cart in context", "make failure recoverable", "let success feel earned"],
+    },
     role: "Flutter architecture, BLoC/Cubit state, dependency injection, checkout motion, and test coverage.",
     challenge:
       "Ordering is more than a menu screen. Loading, simulated network failures, cart adjustments, payment failure, retry, and confirmation all need to preserve context.",

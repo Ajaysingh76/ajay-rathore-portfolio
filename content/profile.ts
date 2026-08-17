@@ -8,8 +8,17 @@ export type Experience = {
   period: string;
   role: string;
   company: string;
+  product?: string;
+  context?: string;
   description: string;
   technologies: readonly string[];
+  focus?: readonly string[];
+  artifact?: {
+    label: string;
+    title: string;
+    steps: readonly string[];
+    note: string;
+  };
 };
 
 export type NavigationItem = {
@@ -105,7 +114,7 @@ export type ProfileContent = {
 export const profile = {
   name: "Ajay Singh Rathore",
   shortName: "AR",
-  role: "Software Engineer",
+  role: "Software Developer",
   email: "ajaysinghtogawas@outlook.com",
   links: {
     linkedIn: "https://www.linkedin.com/in/sg-rathore-ajay",
@@ -118,29 +127,29 @@ export const profile = {
     { label: "Approach", href: "#lab" },
   ],
   hero: {
-    eyebrow: "Flutter engineer · live Android product · screen to server",
+    eyebrow: "Frontend field notes · mobile apps · cloud foundations · web portals",
     heading: {
-      before: "I make mobile product work",
-      emphasis: "visible",
-      after: ".",
+      before: "I make product",
+      emphasis: "decisions",
+      after: " visible.",
     },
     intro:
-      "I'm Ajay Singh Rathore — a Flutter engineer whose portfolio hot-reloads itself, backed by Nutraize, a live Android nutrition product with a 15-second scan-to-macro loop.",
-    primaryAction: "Talk about a mobile product",
-    secondaryAction: "See selected builds",
-    focus: "Flutter · Mobile product · Systems",
+      "I build frontend product surfaces across mobile apps, cloud-backed systems, and web portals — with enough backend fluency to make the whole flow dependable.",
+    primaryAction: "Talk about a product",
+    secondaryAction: "Begin with Nutraize",
+    focus: "Frontend systems · Mobile · Web",
     availability: "Available for work",
     year: "2026",
-    scrollCue: "Scroll to explore",
+    scrollCue: "Follow the decisions",
   },
   artwork: {
     label: "Selected builds",
     status: "Portfolio / online",
-    codeRole: "software engineer",
-    codeFocus: ["mobile", "web"],
+    codeRole: "software developer",
+    codeFocus: ["mobile", "cloud", "web"],
     caption: "Build the\nnext useful thing.",
   },
-  marquee: ["MOBILE APPS", "FULL-STACK BUILDS", "USEFUL SYSTEMS"],
+  marquee: ["MOBILE APPS", "CLOUD FOUNDATIONS", "WEB PORTALS"],
   sections: {
     work: {
       eyebrow: "Work",
@@ -153,10 +162,10 @@ export const profile = {
       imageCountLabel: "images",
     },
     experience: {
-      eyebrow: "Where I've worked",
+      eyebrow: "Experience / field guide",
       heading: "Experience",
       summary:
-        "A path through mobile development, full-stack products, and the systems behind them.",
+        "A public-safe map of the frontend surfaces I’ve worked on: mobile apps, backend and cloud foundations, and the web portal I’m building now.",
       technologiesLabel: "technologies",
     },
     approach: {
@@ -205,12 +214,12 @@ export const profile = {
     contact: {
       eyebrow: "Have a product in mind?",
       headingBefore: "Let's build",
-      headingEmphasis: "something useful.",
+      headingEmphasis: "something people use.",
     },
   },
   footer: {
     copyright: "© 2026 Ajay Singh Rathore",
-    descriptor: "Software engineer · Flutter · React · Node.js",
+    descriptor: "Software developer · React · Flutter · Node.js",
     backToTop: "Back to top",
   },
 } satisfies ProfileContent;
@@ -247,33 +256,66 @@ export const skills = [
 export const experience: readonly Experience[] = [
   {
     period: "Present",
-    role: "Software Engineer",
+    role: "Software Developer",
     company: "nineti GMBH",
     description:
-      "Building high-performance mobile applications and web platforms, including an AI-powered nutrition product with Flutter, Supabase, realtime updates, async task processing, barcode scanning, and cloud-based food detection workflows.",
-    technologies: ["Flutter", "Supabase", "AI/ML"],
+      "Building the frontend for a web portal that turns energy data from properties and meters into a clear, dependable workflow for the people managing it.",
+    product: "Web portal frontend",
+    context: "Energy data · B2B web platform",
+    technologies: ["Frontend", "Web portal", "Data workflows"],
+    focus: ["Property → meter views", "Dense information hierarchy", "Reliable UI states"],
+    artifact: {
+      label: "WEB PORTAL / PUBLIC-SAFE",
+      title: "From meter data to a clear workflow",
+      steps: ["Property", "Meter", "Reading state", "Workflow"],
+      note: "No production UI shown — this map keeps the information architecture visible without exposing unreleased work.",
+    },
   },
   {
     period: "2024",
     role: "Mobile Dev Intern",
     company: "Console Kit",
+    product: "Mobile app frontend",
+    context: "Console Kit · React Native · Node.js / MongoDB foundations",
     description:
       "Built a React Native gaming-gear listing experience and worked across the mobile UI and supporting Node.js/MongoDB foundations.",
-    technologies: ["React Native", "Node.js", "MongoDB"],
+    technologies: ["Frontend", "React Native", "Node.js", "MongoDB"],
+    artifact: {
+      label: "MOBILE LISTING",
+      title: "Gear → review",
+      steps: ["Gaming gear", "Listing UI", "Node / MongoDB"],
+      note: "A mobile listing experience with supporting server foundations.",
+    },
   },
   {
     period: "2023–24",
     role: "Trainee",
-    company: "Airtel India",
-    description: "Worked on scalable REST APIs and Agile workflows.",
-    technologies: ["REST APIs", "Agile"],
+    company: "Systems chapter",
+    product: "Backend + cloud foundations",
+    context: "REST APIs · cloud workflows",
+    description: "Worked on scalable REST APIs and the cloud-backed workflows around them.",
+    technologies: ["Backend", "Cloud", "REST APIs"],
+    artifact: {
+      label: "BACKEND / CLOUD",
+      title: "Request → reliable surface",
+      steps: ["REST API", "Cloud workflow", "Reliable data"],
+      note: "A systems chapter kept at the level of the work, not internal detail.",
+    },
   },
   {
     period: "2024",
     role: "Flutter Intern",
     company: "CodSoft",
+    product: "Cross-platform app builds",
+    context: "CodSoft · Flutter / Dart",
     description: "Shipped three cross-platform apps, including a music player and a to-do list.",
-    technologies: ["Flutter", "Dart"],
+    technologies: ["Frontend", "Flutter", "Dart"],
+    artifact: {
+      label: "CROSS-PLATFORM SET",
+      title: "03 app builds",
+      steps: ["Music player", "To-do list", "Flutter / Dart"],
+      note: "Two named builds plus the broader internship chapter.",
+    },
   },
 ];
 
@@ -284,7 +326,7 @@ export const profileJsonLd = {
     "@type": "Person",
     name: profile.name,
     jobTitle: profile.role,
-    description: "Flutter engineer shipping mobile products from screen to server, including a live Android nutrition product.",
+    description: "Software developer building clear product surfaces across live web and mobile products.",
     sameAs: [profile.links.linkedIn, profile.links.github],
   },
 } as const;

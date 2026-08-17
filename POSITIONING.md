@@ -12,10 +12,11 @@ This is the working positioning canvas for the portfolio experience. It is a hyp
 
 ## Unique attributes
 
-- The portfolio itself demonstrates a live scroll-driven hot-reload loop: code changes, then the device changes.
+- The portfolio presents work as field notes: real product screens staged with hand-drawn study annotations, showing judgment before code.
+- Every featured study ends in an inspectable screen sequence of the real product loop, with a direct link to the shipped or source build.
 - Nutraize is an active Android nutrition product with a published 15-second scan-to-macro loop.
 - The work spans the whole product slice: Flutter UI, Supabase data, asynchronous AI-assisted workflows, and the screen-to-server details that make them dependable.
-- Project chapters show real screens, constraints, architectural decisions, and a concrete outcome instead of only a tech list.
+- Project studies show real screens, constraints, architectural decisions, and a concrete outcome instead of only a tech list.
 
 ## Value themes
 
@@ -35,7 +36,7 @@ The broader trend (cross-platform mobile products increasingly connected to AI-a
 
 ## Positioning statement
 
-> For mobile-first product teams, Ajay is the Flutter engineer whose portfolio hot-reloads itself — and whose live Android nutrition product proves he can ship from screen to server.
+> For mobile-first product teams, Ajay is the Flutter engineer whose portfolio shows the thinking before the code — field notes around real, shipped products — and whose live Android nutrition app proves he can ship from screen to server.
 
 ## Proof hierarchy
 
@@ -47,13 +48,13 @@ The broader trend (cross-platform mobile products increasingly connected to AI-a
 ## Sales narrative
 
 1. **Old way:** read a resume and infer whether the engineer can turn decisions into a release.
-2. **New way:** watch the portfolio type a working app, then hot-reload a recolor, hero state, and motion curve.
+2. **New way:** walk a field study — real screens, the decisions behind them, the product loop in sequence, and the code underneath.
 3. **Evidence:** connect that moment to Nutraize and the concrete project outcomes.
 4. **Action:** invite a conversation about a mobile product that needs an owner.
 
 ## Core message
 
-> The Flutter engineer whose portfolio hot-reloads itself.
+> The mobile engineer whose portfolio shows the work before the code — and ships it after.
 
 ## Validation plan
 

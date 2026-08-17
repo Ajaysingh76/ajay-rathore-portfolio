@@ -1,22 +1,18 @@
 "use client";
 
-import { Fragment, useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 import { chapters } from "@/content/chapters";
 import { experienceLabels } from "@/content/experience";
 import { profile, profileJsonLd } from "@/content/profile";
-import { ChapterScene } from "./scenes/ChapterScene";
 import { ContactFinale } from "./scenes/ContactFinale";
-import { HotReload } from "./scenes/HotReload";
-import { Hook } from "./scenes/Hook";
-import { SkillsTicker } from "./scenes/SkillsTicker";
+import { FieldNotesScene } from "./scenes/FieldNotesScene";
+import { InterfaceCover } from "./scenes/InterfaceCover";
+import { StudyInterlude } from "./scenes/StudyInterlude";
 import { Timeline } from "./scenes/Timeline";
 import { WorkArchive } from "./scenes/WorkArchive";
-import { useExperienceProgress } from "./scroll/useExperienceProgress";
 
 export function Experience() {
-  const hotReloadRef = useRef<HTMLElement | null>(null);
-  const hotReloadProgress = useExperienceProgress({ hotReload: hotReloadRef });
   const [isMotionReduced, setIsMotionReduced] = useState(false);
   const [scrollFraction, setScrollFraction] = useState(0);
   const featuredChapters = chapters.filter((chapter) => chapter.featured && chapter.code);
@@ -71,14 +67,22 @@ export function Experience() {
         <a className="experience-header-contact" href={`mailto:${profile.email}`}>Let&apos;s talk <span aria-hidden="true">↗</span></a>
       </header>
 
-      <Hook isMotionReduced={isMotionReduced} />
-      <HotReload progress={hotReloadProgress} sectionRef={hotReloadRef} isMotionReduced={isMotionReduced} />
-      {featuredChapters.map((chapter, position) => (
-        <Fragment key={chapter.slug}>
-          <ChapterScene chapter={chapter} position={position} total={featuredChapters.length} isMotionReduced={isMotionReduced} />
-          {position < featuredChapters.length - 1 ? <SkillsTicker /> : null}
-        </Fragment>
-      ))}
+      <InterfaceCover isMotionReduced={isMotionReduced} />
+      {featuredChapters.map((chapter, position) => {
+        const next = featuredChapters[position + 1];
+      return (
+          <Fragment key={chapter.slug}>
+            <FieldNotesScene
+              chapter={chapter}
+              position={position}
+              displayIndex={String(position + 1).padStart(2, "0")}
+              total={featuredChapters.length}
+              isMotionReduced={isMotionReduced}
+            />
+            {next ? <StudyInterlude from={chapter} to={next} toIndex={String(position + 2).padStart(2, "0")} /> : null}
+          </Fragment>
+      );
+      })}
       <WorkArchive />
       <Timeline />
       <ContactFinale />
