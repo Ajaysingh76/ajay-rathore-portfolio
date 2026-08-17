@@ -65,8 +65,8 @@ export function InterfaceCover({ isMotionReduced }: InterfaceCoverProps) {
             </a>
           </div>
           <div className="field-cover-proof">
-            <span>Live product</span>
-            <strong>Nutraize · Android · 15-second scan-to-macro loop</strong>
+            <span>Flagship build</span>
+            <strong>Nutraize · Flutter · async scan → editable meal log</strong>
           </div>
         </div>
 

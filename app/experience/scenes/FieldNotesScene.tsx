@@ -53,9 +53,44 @@ function getImages(chapter: Chapter): readonly Extract<ProjectImage, { kind: "im
   return chapter.gallery.filter((image): image is Extract<ProjectImage, { kind: "image" }> => image.kind === "image");
 }
 
-function ScreenPlate({ image, index, active }: { image: Extract<ProjectImage, { kind: "image" }>; index: number; active: boolean }) {
+function ScreenPlate({
+  image,
+  index,
+  active,
+  onActivate,
+  onHoverStart,
+  onHoverEnd,
+}: {
+  image: Extract<ProjectImage, { kind: "image" }>;
+  index: number;
+  active: boolean;
+  onActivate: () => void;
+  onHoverStart: () => void;
+  onHoverEnd: () => void;
+}) {
+  const handleKeyDown = (event: KeyboardEvent<HTMLElement>) => {
+    if (event.key !== "Enter" && event.key !== " ") {
+      return;
+    }
+
+    event.preventDefault();
+    onActivate();
+  };
+
   return (
-    <figure className={`field-study-screen ${active ? "is-active" : ""}`}>
+    <figure
+      className={`field-study-screen ${active ? "is-active" : ""}`}
+      role="button"
+      tabIndex={0}
+      aria-pressed={active}
+      aria-label={`${image.label} screen — focus sequence`}
+      onMouseEnter={onHoverStart}
+      onMouseLeave={onHoverEnd}
+      onFocus={onHoverStart}
+      onBlur={onHoverEnd}
+      onClick={onActivate}
+      onKeyDown={handleKeyDown}
+    >
       <span className="field-screen-index">0{index + 1}</span>
       <Image
         src={image.src}
@@ -123,7 +158,20 @@ export function FieldNotesScene({ chapter, position, displayIndex, total, isMoti
   const notes = study?.notes ?? ["frame the problem", "shape the next state", "ship the useful part"];
   const headline = study?.headline ?? chapter.description;
   const loopLength = Math.max(images.length, notes.length, 1);
-  const activeIndex = Math.min(loopLength - 1, Math.floor(progress * loopLength));
+  const scrollActiveIndex = Math.min(loopLength - 1, Math.floor(progress * loopLength));
+  const [hoveredScreenIndex, setHoveredScreenIndex] = useState<number | null>(null);
+  const [selectedScreenIndex, setSelectedScreenIndex] = useState<number | null>(null);
+  const previousScrollActiveIndex = useRef(scrollActiveIndex);
+  useEffect(() => {
+    if (previousScrollActiveIndex.current === scrollActiveIndex) {
+      return;
+    }
+
+    previousScrollActiveIndex.current = scrollActiveIndex;
+    setSelectedScreenIndex(null);
+    setHoveredScreenIndex(null);
+  }, [scrollActiveIndex]);
+  const activeIndex = hoveredScreenIndex ?? selectedScreenIndex ?? scrollActiveIndex;
   /** A small bounded drift keeps the board alive without pinning it over the proof. */
   const boardOffset = isMotionReduced ? 0 : (progress - 0.5) * -16;
   const progressStyle = {
@@ -151,7 +199,7 @@ export function FieldNotesScene({ chapter, position, displayIndex, total, isMoti
     <section
       ref={sectionRef}
       id={position === 0 ? "work" : undefined}
-      className={`experience-scene field-study field-study-${chapter.accent} ${isInView ? "is-in" : ""}`}
+      className={`experience-scene field-study field-study-${chapter.accent} ${position === 0 ? "field-study-lead" : ""} ${isInView ? "is-in" : ""}`}
       data-scene={`field-study-${chapter.slug}`}
       style={progressStyle}
       aria-labelledby={`${chapter.slug}-heading`}
@@ -197,7 +245,18 @@ export function FieldNotesScene({ chapter, position, displayIndex, total, isMoti
                 onKeyDown={handleScreenRailKeyDown}
               >
                 {images.length > 0 ? images.map((image, index) => (
-                  <ScreenPlate key={image.src} image={image} index={index} active={index === activeIndex} />
+                  <ScreenPlate
+                    key={image.src}
+                    image={image}
+                    index={index}
+                    active={index === activeIndex}
+                    onActivate={() => {
+                      setSelectedScreenIndex(index);
+                      setHoveredScreenIndex(index);
+                    }}
+                    onHoverStart={() => setHoveredScreenIndex(index)}
+                    onHoverEnd={() => setHoveredScreenIndex(null)}
+                  />
                 )) : (
                   <div className="field-study-empty">Interface study available in the repository.</div>
                 )}
@@ -219,7 +278,7 @@ export function FieldNotesScene({ chapter, position, displayIndex, total, isMoti
               ) : null}
               <span className="field-study-line" aria-hidden="true"><i /></span>
               </div>
-              <p className="field-study-screen-hint" id={`${chapter.slug}-screen-hint`}>Focus the sequence and use ← → to move through the screens.</p>
+              <p className="field-study-screen-hint" id={`${chapter.slug}-screen-hint`}>Hover or click a screen · use ← → to move through the sequence.</p>
             </div>
           </div>
 
@@ -239,6 +298,39 @@ export function FieldNotesScene({ chapter, position, displayIndex, total, isMoti
             <NoteBlock label="My role">{chapter.role}</NoteBlock>
             <a className="field-study-link" href={chapter.url}>{chapter.sourceLabel} <span aria-hidden="true">↗</span></a>
           </div>
+
+          {chapter.proofPoints ? (
+            <div className="field-study-proof-grid" aria-label={`${chapter.title} proof points`}>
+              {chapter.proofPoints.map((point) => (
+                <div className="field-study-proof-point" key={point.label}>
+                  <span>{point.label}</span>
+                  <strong>{point.value}</strong>
+                  <small>{point.detail}</small>
+                </div>
+              ))}
+            </div>
+          ) : null}
+
+          {chapter.architecture ? (
+            <section className="field-study-architecture" aria-labelledby={`${chapter.slug}-architecture-heading`}>
+              <div className="field-study-architecture-head">
+                <div>
+                  <p className="field-kicker"><span aria-hidden="true">↳</span> {chapter.architecture.kicker}</p>
+                  <h4 id={`${chapter.slug}-architecture-heading`}>{chapter.architecture.title}</h4>
+                </div>
+                <p>{chapter.architecture.summary}</p>
+              </div>
+              <ol className="field-study-architecture-flow">
+                {chapter.architecture.steps.map((step) => (
+                  <li key={step.label}>
+                    <span>{step.label}</span>
+                    <strong>{step.detail}</strong>
+                    <small>{step.layer}</small>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ) : null}
 
           <details className="field-study-under-hood">
             <summary>Under the hood <span aria-hidden="true">↘</span></summary>

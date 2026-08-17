@@ -51,6 +51,18 @@ export type ProjectImage =
       label: string;
     };
 
+export type ChapterProofPoint = {
+  label: string;
+  value: string;
+  detail: string;
+};
+
+export type ChapterArchitectureStep = {
+  label: string;
+  detail: string;
+  layer: string;
+};
+
 export type Chapter = {
   index: string;
   /** Featured chapters appear in the interactive experience; the rest stay in the static archive. */
@@ -75,6 +87,14 @@ export type Chapter = {
   result: string;
   stack: readonly string[];
   gallery: readonly ProjectImage[];
+  /** Proof-led additions for a flagship build; omitted for smaller studies. */
+  proofPoints?: readonly ChapterProofPoint[];
+  architecture?: {
+    kicker: string;
+    title: string;
+    summary: string;
+    steps: readonly ChapterArchitectureStep[];
+  };
   /** Featured studies only: editorial + code layers for the interactive experience. */
   study?: ChapterStudy;
   code?: ChapterCode;
@@ -96,7 +116,7 @@ export const chapters = [
     url: "https://nutraize.org",
     sourceLabel: "Open product",
     accent: "coral",
-    metric: "15 sec scan-to-macro",
+    metric: "15 sec scan-to-macro target",
     study: {
       layout: "scan",
       headline: "A meal log should feel like relief, not homework.",
@@ -107,7 +127,72 @@ export const chapters = [
         className: "is-plate",
       },
     },
-    role: "Mobile product design, Flutter implementation, Supabase integration, and the AI-assisted capture-to-log workflow.",
+    role: "Mobile product design, Flutter implementation, Supabase integration, and the AI-assisted capture-to-log workflow across the Go scan worker.",
+    proofPoints: [
+      {
+        label: "Loop target",
+        value: "15 sec",
+        detail: "scan → editable macro log",
+      },
+      {
+        label: "Input paths",
+        value: "4 modes",
+        detail: "food · label · barcode · gallery",
+      },
+      {
+        label: "Recovery",
+        value: "Async",
+        detail: "pending scans survive app transitions",
+      },
+      {
+        label: "Enrichment",
+        value: "3 layers",
+        detail: "FatSecret · local DB · estimate fallback",
+      },
+    ],
+    architecture: {
+      kicker: "Engineering proof / Nutraize scan pipeline",
+      title: "The interface is only the first layer.",
+      summary:
+        "A scan stays useful because the client, queue, model, lookup services, and diary agree on one recoverable state.",
+      steps: [
+        {
+          label: "01 / Capture",
+          detail: "Flutter camera or nutrition-label input",
+          layer: "Client",
+        },
+        {
+          label: "02 / Store",
+          detail: "Compress → upload to Supabase Storage",
+          layer: "Data",
+        },
+        {
+          label: "03 / Queue",
+          detail: "Authenticated /scan request → Go worker",
+          layer: "Backend",
+        },
+        {
+          label: "04 / Detect",
+          detail: "Gemini extracts structured food or label data",
+          layer: "Model",
+        },
+        {
+          label: "05 / Enrich",
+          detail: "FatSecret → local food DB → estimate fallback",
+          layer: "Lookup",
+        },
+        {
+          label: "06 / Recover",
+          detail: "Supabase result → notification / pending state",
+          layer: "State",
+        },
+        {
+          label: "07 / Log",
+          detail: "Editable result → logged meal",
+          layer: "Product",
+        },
+      ],
+    },
     challenge:
       "Manual calorie tracking asks people to search databases, type every ingredient, and guess portions. The product had to make the first useful log feel immediate.",
     constraints:
@@ -118,7 +203,7 @@ export const chapters = [
       "Flutter keeps the mobile surface consistent; Supabase handles the product data layer and realtime updates; async processing keeps the AI scan from blocking the UI.",
     result:
       "The public product is active on Android with an iOS waitlist, and its published product metric is a 15-second scan-to-macro loop.",
-    stack: ["Flutter", "Supabase", "AI food detection", "Barcode scanning"],
+    stack: ["Flutter", "Supabase", "Go scan worker", "Google Cloud", "AI food detection", "Barcode scanning"],
     gallery: [
       {
         kind: "image",
