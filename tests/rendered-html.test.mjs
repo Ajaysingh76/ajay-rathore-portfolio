@@ -23,13 +23,13 @@ test("server-renders the portfolio homepage", async () => {
 
   const html = await response.text();
   assert.match(html, /<title>Ajay Singh Rathore — Software Engineer<\/title>/i);
-  assert.match(html, /I make mobile product work/);
+  assert.match(html, /I make product[\s\S]*decisions[\s\S]*visible/);
   assert.match(html, /Selected work/);
   assert.match(html, /Software Engineer/);
   assert.match(html, /Nutraize/);
   assert.match(html, /nineti GMBH/);
   assert.match(html, /ajaysinghtogawas@outlook\.com/);
-  assert.match(html, /lets-talk\.dart/);
+  assert.match(html, /Email Ajay/);
   assert.match(html, /application\/ld\+json/);
   assert.equal((html.match(/<h1[\s>]/gi) ?? []).length, 1, "homepage must render exactly one h1");
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
