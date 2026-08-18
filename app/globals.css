@@ -1651,14 +1651,31 @@ body::after { content: ""; position: fixed; z-index: 90; inset: 0; pointer-event
 }
 
 /* Public-safe portal map: compact, authored structure instead of a faux product screenshot. */
+.experience-page .experience-current {
+  align-items: start;
+}
+.experience-page .experience-current-rail,
+.experience-page .experience-current-body,
+.experience-page .experience-current-art {
+  align-self: start;
+}
+.experience-page .experience-current-rail {
+  min-height: 0;
+}
 .experience-page .experience-current-art {
   min-height: 0;
+  height: fit-content;
   border: 0;
   border-left: 1px solid var(--field-line);
   background: var(--field-surface);
 }
 .experience-page .experience-current-art > .experience-atlas {
-  padding: 24px 0 54px 28px;
+  min-height: 0;
+  padding: 24px 0 24px 28px;
+}
+.experience-page .experience-art-caption {
+  position: static;
+  display: block;
 }
 .experience-page .experience-atlas-header {
   padding-bottom: 12px;
@@ -1725,6 +1742,17 @@ body::after { content: ""; position: fixed; z-index: 90; inset: 0; pointer-event
   font-size: 12px;
   line-height: 1.2;
 }
+.experience-page .experience-atlas-steps li > div {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+.experience-page .experience-atlas-steps li p {
+  margin: 0;
+  color: var(--field-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
 .experience-page .experience-atlas-note {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -1782,7 +1810,7 @@ body::after { content: ""; position: fixed; z-index: 90; inset: 0; pointer-event
     border-left: 0;
   }
   .experience-page .experience-current-art > .experience-atlas {
-    padding: 22px 0 54px;
+    padding: 22px 0 24px;
   }
 }
 

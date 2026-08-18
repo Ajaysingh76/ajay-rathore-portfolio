@@ -28,9 +28,12 @@ export function ExperienceAtlas({ item, compact = false }: ExperienceAtlasProps)
       </div>
       <ol className="experience-atlas-steps">
         {artifact.steps.map((step, index) => (
-          <li key={step}>
+          <li key={typeof step === "string" ? step : step.title}>
             <span>{String(index + 1).padStart(2, "0")}</span>
-            <strong>{step}</strong>
+            <div>
+              <strong>{typeof step === "string" ? step : step.title}</strong>
+              {typeof step === "string" ? null : <p>{step.description}</p>}
+            </div>
           </li>
         ))}
       </ol>

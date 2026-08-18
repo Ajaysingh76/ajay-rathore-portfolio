@@ -4,6 +4,13 @@ export type Principle = {
   description: string;
 };
 
+export type ExperienceArtifactStep =
+  | string
+  | {
+      title: string;
+      description: string;
+    };
+
 export type Experience = {
   period: string;
   role: string;
@@ -16,7 +23,7 @@ export type Experience = {
   artifact?: {
     label: string;
     title: string;
-    steps: readonly string[];
+    steps: readonly ExperienceArtifactStep[];
     note: string;
   };
 };
@@ -268,7 +275,28 @@ export const experience: readonly Experience[] = [
     artifact: {
       label: "WEB PORTAL / PUBLIC-SAFE",
       title: "From meter data to a clear workflow",
-      steps: ["Property", "Meter", "Reading state", "Workflow"],
+      steps: [
+        {
+          title: "Session sync",
+          description:
+            "Auth had to survive multiple open tabs without racing itself. Moved from a single in-memory token to a BroadcastChannel-synced refresh, so one tab's silent refresh doesn't collide with another's.",
+        },
+        {
+          title: "Cache boundaries",
+          description:
+            "CDN caching and client-side data caching were solving different problems and stepping on each other. Drew a clear line between what CloudFront should own and what React Query should own, so stale data and stale assets stopped being the same bug.",
+        },
+        {
+          title: "Service worker lifecycle",
+          description:
+            "A stale service worker was silently serving old code after deploys. Redesigned the update lifecycle so new versions activate predictably instead of waiting on a tab close the user never does.",
+        },
+        {
+          title: "Guided onboarding",
+          description:
+            "A dense B2B tool needed a first-run path without hard-coding it to one screen flow. Built a step-based tour provider that can attach to any part of the product as new features ship.",
+        },
+      ],
       note: "No production UI shown — this map keeps the information architecture visible without exposing unreleased work.",
     },
   },
